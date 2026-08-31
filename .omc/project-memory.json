@@ -1,0 +1,124 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1788203417867,
+  "projectRoot": "/home/tminww/Projects/elixir/chat_app",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "assets",
+      "lib",
+      "test"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "_build": {
+      "path": "_build",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1788203417861,
+      "keyFiles": [
+        "esbuild-linux-x64",
+        "tailwind-linux-x64-4.3.0"
+      ]
+    },
+    "assets": {
+      "path": "assets",
+      "purpose": "Static assets",
+      "fileCount": 1,
+      "lastAccessed": 1788203417862,
+      "keyFiles": [
+        "tsconfig.json"
+      ]
+    },
+    "config": {
+      "path": "config",
+      "purpose": "Configuration files",
+      "fileCount": 5,
+      "lastAccessed": 1788203417863,
+      "keyFiles": [
+        "config.exs",
+        "dev.exs",
+        "prod.exs",
+        "runtime.exs",
+        "test.exs"
+      ]
+    },
+    "deps": {
+      "path": "deps",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1788203417863,
+      "keyFiles": []
+    },
+    "lib": {
+      "path": "lib",
+      "purpose": "Library code",
+      "fileCount": 2,
+      "lastAccessed": 1788203417864,
+      "keyFiles": [
+        "chat_app.ex",
+        "chat_app_web.ex"
+      ]
+    },
+    "priv": {
+      "path": "priv",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1788203417866,
+      "keyFiles": []
+    },
+    "test": {
+      "path": "test",
+      "purpose": "Test files",
+      "fileCount": 1,
+      "lastAccessed": 1788203417866,
+      "keyFiles": [
+        "test_helper.exs"
+      ]
+    },
+    "assets/vendor": {
+      "path": "assets/vendor",
+      "purpose": "Third-party code",
+      "fileCount": 2,
+      "lastAccessed": 1788203417866,
+      "keyFiles": [
+        "heroicons.js",
+        "topbar.js"
+      ]
+    },
+    "priv/static": {
+      "path": "priv/static",
+      "purpose": "Static files",
+      "fileCount": 2,
+      "lastAccessed": 1788203417867,
+      "keyFiles": [
+        "favicon.ico",
+        "robots.txt"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}
